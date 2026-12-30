@@ -131,7 +131,17 @@ const translations = {
         },
         projects: {
             eyebrow: "Projetos",
-            title: "Cases que demonstram construção de sistemas reais",
+            title: "Demonstrações interativas",
+            demos: {
+                note: "Explore as interfaces com dados fictícios, sem criar conta. Os repositórios incluem as APIs em Java e Spring Boot.",
+                hub: "Abrir galeria de demonstrações",
+                test: "Testar",
+                more: "Outros projetos",
+                helpdesk: "Abra um chamado, defina a prioridade e acompanhe o prazo de atendimento.",
+                logitrack: "Acompanhe uma entrega no mapa, registre uma ocorrência ou reagende um pedido.",
+                hospital: "Consulte a agenda médica, filtre pacientes e abra um prontuário de exemplo.",
+                playspace: "Confira os horários disponíveis, simule uma reserva e acompanhe a ocupação das quadras."
+            },
             labels: {
                 problem: "Problema resolvido",
                 features: "Funcionalidades principais",
@@ -173,10 +183,6 @@ const translations = {
                 challenge: "Responsividade, integração com Firebase e experiência simples para diferentes usuários."
             },
             nextTitle: "Projetos em finalização para novos estudos de caso",
-            helpdesk: {
-                title: "Sistema HelpDesk",
-                text: "Sistema para abertura, acompanhamento e gestão de chamados, com autenticação, dashboard, SLA e fluxo operacional."
-            },
             auditor: {
                 title: "AI Web Auditor",
                 text: "Ferramenta para auditoria de páginas web com análise técnica, relatórios e apoio de IA generativa."
@@ -424,7 +430,17 @@ const translations = {
         },
         projects: {
             eyebrow: "Projects",
-            title: "Case studies that show real system development",
+            title: "Interactive demos",
+            demos: {
+                note: "Try the interfaces with sample data. No sign-up required. The repositories include the Java and Spring Boot APIs.",
+                hub: "Open demo gallery",
+                test: "Try",
+                more: "Other projects",
+                helpdesk: "Create a ticket, choose a priority and track the response deadline.",
+                logitrack: "Track a delivery on the map, report an issue or reschedule an order.",
+                hospital: "Check the appointment schedule, filter patients and open a sample medical record.",
+                playspace: "Check court availability, try booking a time slot and track occupancy."
+            },
             labels: {
                 problem: "Problem solved",
                 features: "Key features",
@@ -466,10 +482,6 @@ const translations = {
                 challenge: "Responsiveness, Firebase integration, and a simple experience for different users."
             },
             nextTitle: "Projects in final development for new case studies",
-            helpdesk: {
-                title: "HelpDesk System",
-                text: "System for opening, tracking, and managing support tickets, with authentication, dashboard, SLA, and operational workflow."
-            },
             auditor: {
                 title: "AI Web Auditor",
                 text: "Tool for auditing web pages with technical analysis, reports, and generative AI support."
