@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://matheus-samuel-dev.github.io/Portfolio/">🌐 Site Online</a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/matheus-samuel-dev">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/matheus-samuel-dev/">LinkedIn</a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/matheus-samuel-dev">GitHub</a>
 </p>
@@ -77,6 +77,19 @@ Além de servir como cartão de visitas digital, o projeto demonstra meus conhec
 ---
 
 ## 💼 Projetos Apresentados
+
+### Demonstrações interativas
+
+[Explorar os quatro sistemas](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/) · [Ver a seção de projetos](https://matheus-samuel-dev.github.io/Portfolio/#projetos)
+
+As interfaces usam dados fictícios e funcionam no navegador, sem cadastro.
+
+| Projeto | Demonstração | Código-fonte |
+| --- | --- | --- |
+| **HelpDesk** · Chamados de suporte | [Testar HelpDesk](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/helpdesk/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-helpdesk) |
+| **LogiTrack** · Gestão de entregas | [Testar LogiTrack](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/logitrack/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-gestao-entregas) |
+| **HealthCare** · Gestão hospitalar | [Testar HealthCare](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/hospital/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-gestao-hospitalar) |
+| **PlaySpace** · Reserva de quadras | [Testar PlaySpace](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/playspace/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-reserva-quadras) |
 
 ### 🌐 Portfólio Profissional
 
@@ -158,7 +171,7 @@ Sempre buscando novos desafios para aplicar conhecimentos, aprender novas tecnol
 
 ### 🔗 Contato
 
-- LinkedIn: https://www.linkedin.com/in/matheus-samuel-dev
+- LinkedIn: https://www.linkedin.com/in/matheus-samuel-dev/
 - GitHub: https://github.com/matheus-samuel-dev
 
 ---

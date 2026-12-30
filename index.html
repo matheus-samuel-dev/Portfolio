@@ -28,7 +28,7 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=demos-1">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
 
@@ -100,7 +100,7 @@
                         <a href="https://github.com/matheus-samuel-dev" target="_blank" rel="noopener noreferrer"
                             class="btn btn-secondary" data-i18n="hero.ctaGithub" data-i18n-attr="aria-label"
                             data-i18n-key="a11y.githubProfile">GitHub</a>
-                        <a href="https://www.linkedin.com/in/matheus-samuel-dev" target="_blank"
+                        <a href="https://www.linkedin.com/in/matheus-samuel-dev/" target="_blank"
                             rel="noopener noreferrer" class="btn btn-secondary" data-i18n="hero.ctaLinkedin"
                             data-i18n-attr="aria-label" data-i18n-key="a11y.linkedinProfile">LinkedIn</a>
                         <a href="assets/cv/curriculo-matheus-samuel.pdf" download
@@ -347,9 +347,90 @@
         <section class="projetos section-shell" id="projetos">
             <div class="section-title">
                 <span class="section-kicker" data-i18n="projects.eyebrow">Projetos</span>
-                <h2 data-i18n="projects.title">Cases que demonstram constru&ccedil;&atilde;o de sistemas reais</h2>
+                <h2 data-i18n="projects.title">Demonstrações interativas</h2>
+                <p class="demo-note" data-i18n="projects.demos.note">Explore as interfaces com dados fictícios, sem criar conta. Os repositórios incluem as APIs em Java e Spring Boot.</p>
+                <a class="demo-hub" href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+                    <span data-i18n="projects.demos.hub">Abrir galeria de demonstrações</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
             </div>
 
+            <div class="projects-grid" id="demos">
+                <article class="project-card demo-card" aria-labelledby="name-helpdesk">
+                    <div class="project-title">
+                        <img src="assets/projects/helpdesk.png" width="42" height="42" alt="" loading="lazy">
+                        <h3 id="name-helpdesk">HelpDesk</h3>
+                    </div>
+                    <p class="project-description" data-i18n="projects.demos.helpdesk">Abra um chamado, defina a prioridade e acompanhe o prazo de atendimento.</p>
+                    <div class="project-buttons">
+                        <a class="btn-demo" href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/helpdesk/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            <span><span data-i18n="projects.demos.test">Testar</span> HelpDesk</span>
+                        </a>
+                        <a class="btn-github" href="https://github.com/matheus-samuel-dev/sistema-helpdesk" target="_blank" rel="noopener noreferrer"
+                            aria-labelledby="code-helpdesk name-helpdesk">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span id="code-helpdesk" data-i18n="buttons.github">GitHub</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card demo-card" aria-labelledby="name-logitrack">
+                    <div class="project-title">
+                        <img src="assets/projects/logitrack.png" width="42" height="42" alt="" loading="lazy">
+                        <h3 id="name-logitrack">LogiTrack</h3>
+                    </div>
+                    <p class="project-description" data-i18n="projects.demos.logitrack">Acompanhe uma entrega no mapa, registre uma ocorrência ou reagende um pedido.</p>
+                    <div class="project-buttons">
+                        <a class="btn-demo" href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/logitrack/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            <span><span data-i18n="projects.demos.test">Testar</span> LogiTrack</span>
+                        </a>
+                        <a class="btn-github" href="https://github.com/matheus-samuel-dev/sistema-gestao-entregas" target="_blank" rel="noopener noreferrer"
+                            aria-labelledby="code-logitrack name-logitrack">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span id="code-logitrack" data-i18n="buttons.github">GitHub</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card demo-card" aria-labelledby="name-hospital">
+                    <div class="project-title">
+                        <img src="assets/projects/hospital.png" width="42" height="42" alt="" loading="lazy">
+                        <h3 id="name-hospital">HealthCare</h3>
+                    </div>
+                    <p class="project-description" data-i18n="projects.demos.hospital">Consulte a agenda médica, filtre pacientes e abra um prontuário de exemplo.</p>
+                    <div class="project-buttons">
+                        <a class="btn-demo" href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/hospital/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            <span><span data-i18n="projects.demos.test">Testar</span> HealthCare</span>
+                        </a>
+                        <a class="btn-github" href="https://github.com/matheus-samuel-dev/sistema-gestao-hospitalar" target="_blank" rel="noopener noreferrer"
+                            aria-labelledby="code-hospital name-hospital">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span id="code-hospital" data-i18n="buttons.github">GitHub</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card demo-card" aria-labelledby="name-playspace">
+                    <div class="project-title">
+                        <img src="assets/projects/playspace.png" width="42" height="42" alt="" loading="lazy">
+                        <h3 id="name-playspace">PlaySpace</h3>
+                    </div>
+                    <p class="project-description" data-i18n="projects.demos.playspace">Confira os horários disponíveis, simule uma reserva e acompanhe a ocupação das quadras.</p>
+                    <div class="project-buttons">
+                        <a class="btn-demo" href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/playspace/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            <span><span data-i18n="projects.demos.test">Testar</span> PlaySpace</span>
+                        </a>
+                        <a class="btn-github" href="https://github.com/matheus-samuel-dev/sistema-reserva-quadras" target="_blank" rel="noopener noreferrer"
+                            aria-labelledby="code-playspace name-playspace">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span id="code-playspace" data-i18n="buttons.github">GitHub</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="more-projects" data-i18n="projects.demos.more">Outros projetos</h3>
             <div class="projects-grid">
                 <article class="project-card project-card--featured">
                     <span class="project-badge" data-i18n="badges.featured">Destaque</span>
@@ -720,11 +801,6 @@
                 <div class="roadmap-grid">
                     <article class="roadmap-card">
                         <span data-i18n="badges.next">Em finaliza&ccedil;&atilde;o</span>
-                        <h4 data-i18n="projects.helpdesk.title">Sistema HelpDesk</h4>
-                        <p data-i18n="projects.helpdesk.text">Sistema para abertura, acompanhamento e gest&atilde;o de chamados, com autentica&ccedil;&atilde;o, dashboard, SLA e fluxo operacional.</p>
-                    </article>
-                    <article class="roadmap-card">
-                        <span data-i18n="badges.next">Em finaliza&ccedil;&atilde;o</span>
                         <h4 data-i18n="projects.auditor.title">AI Web Auditor</h4>
                         <p data-i18n="projects.auditor.text">Ferramenta para auditoria de p&aacute;ginas web com an&aacute;lise t&eacute;cnica, relat&oacute;rios e apoio de IA generativa.</p>
                     </article>
@@ -798,7 +874,7 @@
                     <div class="contact-actions">
                         <a href="mailto:matheussamuel05@gmail.com" class="btn btn-primary" data-i18n="contact.email"
                             data-i18n-attr="aria-label" data-i18n-key="a11y.emailAction">Enviar e-mail</a>
-                        <a href="https://www.linkedin.com/in/matheus-samuel-dev" target="_blank"
+                        <a href="https://www.linkedin.com/in/matheus-samuel-dev/" target="_blank"
                             rel="noopener noreferrer" class="btn btn-secondary" data-i18n="contact.linkedin"
                             data-i18n-attr="aria-label" data-i18n-key="a11y.linkedinProfile">LinkedIn</a>
                         <a href="https://github.com/matheus-samuel-dev" target="_blank" rel="noopener noreferrer"
@@ -886,7 +962,7 @@
                 aria-label="GitHub de Matheus Samuel" data-i18n-attr="aria-label" data-i18n-key="a11y.githubProfile">
                 <i class="fa-brands fa-github" aria-hidden="true"></i>
             </a>
-            <a href="https://www.linkedin.com/in/matheus-samuel-dev" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.linkedin.com/in/matheus-samuel-dev/" target="_blank" rel="noopener noreferrer"
                 aria-label="LinkedIn de Matheus Samuel" data-i18n-attr="aria-label" data-i18n-key="a11y.linkedinProfile">
                 <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
             </a>
@@ -902,7 +978,7 @@
         <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
     </button>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=demos-1"></script>
 </body>
 
 </html>
